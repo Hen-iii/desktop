@@ -1,0 +1,15 @@
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Client\obj\Debug\net10.0\MyApp.Client.csproj.AssemblyReference.cache
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Client\obj\Debug\net10.0\MyApp.Client.GeneratedMSBuildEditorConfig.editorconfig
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Client\obj\Debug\net10.0\MyApp.Client.AssemblyInfoInputs.cache
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Client\obj\Debug\net10.0\MyApp.Client.AssemblyInfo.cs
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Client\obj\Debug\net10.0\MyApp.Client.csproj.CoreCompileInputs.cache
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Client\bin\Debug\net10.0\MyApp.Client.deps.json
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Client\bin\Debug\net10.0\MyApp.Client.dll
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Client\bin\Debug\net10.0\MyApp.Client.pdb
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Client\bin\Debug\net10.0\MyApp.Shared.dll
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Client\bin\Debug\net10.0\MyApp.Shared.pdb
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Client\obj\Debug\net10.0\MyApp.Cl.EBC0D645.Up2Date
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Client\obj\Debug\net10.0\MyApp.Client.dll
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Client\obj\Debug\net10.0\refint\MyApp.Client.dll
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Client\obj\Debug\net10.0\MyApp.Client.pdb
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Client\obj\Debug\net10.0\ref\MyApp.Client.dll

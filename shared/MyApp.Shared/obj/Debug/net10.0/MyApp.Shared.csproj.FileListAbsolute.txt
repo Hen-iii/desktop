@@ -1,0 +1,12 @@
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Shared\bin\Debug\net10.0\MyApp.Shared.deps.json
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Shared\bin\Debug\net10.0\MyApp.Shared.dll
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Shared\bin\Debug\net10.0\MyApp.Shared.pdb
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Shared\obj\Debug\net10.0\MyApp.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Shared\obj\Debug\net10.0\MyApp.Shared.AssemblyInfoInputs.cache
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Shared\obj\Debug\net10.0\MyApp.Shared.AssemblyInfo.cs
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Shared\obj\Debug\net10.0\MyApp.Shared.csproj.CoreCompileInputs.cache
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Shared\obj\Debug\net10.0\MyApp.Shared.dll
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Shared\obj\Debug\net10.0\refint\MyApp.Shared.dll
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Shared\obj\Debug\net10.0\MyApp.Shared.pdb
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Shared\obj\Debug\net10.0\ref\MyApp.Shared.dll
+D:\13\c#\banan\02-honap-neve\src\shared\MyApp.Shared\obj\Debug\net10.0\MyApp.Sh.755F5CBE.Up2Date
