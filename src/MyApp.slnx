@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/MyApp.WebApi/MyApp.WebApi.csproj" />
+  </Folder>
+  <Folder Name="/Dokumentacio/">
+    <File Path="../README.md" />
+  </Folder>
+  <Folder Name="/frontend/">
+    <Project Path="frontend/client/wpf/MyApp.Client.Wpf.csproj" />
+  </Folder>
+  <Folder Name="/shared/">
+    <Project Path="shared/MyApp.Client/MyApp.Client.csproj" />
+    <Project Path="shared/MyApp.Shared/MyApp.Shared.csproj" />
+  </Folder>
+</Solution>

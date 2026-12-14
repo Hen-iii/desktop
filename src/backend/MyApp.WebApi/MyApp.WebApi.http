@@ -1,0 +1,4 @@
+@host = http://localhost:5056
+
+### Napi üzenet lekérése
+GET {{host}}/api/daily-message
