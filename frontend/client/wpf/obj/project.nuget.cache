@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "LTX71tK9UBw=",
+  "success": true,
+  "projectFilePath": "D:\\13\\c#\\banan\\02-honap-neve\\src\\frontend\\client\\wpf\\MyApp.Client.Wpf.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Heni\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.0\\communitytoolkit.mvvm.8.4.0.nupkg.sha512"
+  ],
+  "logs": []
+}
