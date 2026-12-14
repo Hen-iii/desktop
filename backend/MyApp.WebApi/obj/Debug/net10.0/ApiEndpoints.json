@@ -1,0 +1,22 @@
+[
+  {
+    "ContainingType": "MyApp.WebApi.Controllers.HealthController",
+    "Method": "Get",
+    "RelativePath": "api/health",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyApp.WebApi.Controllers.MonthNameController",
+    "Method": "Get",
+    "RelativePath": "api/month-name",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
