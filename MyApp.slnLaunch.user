@@ -1,0 +1,23 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "backend\\MyApp.WebApi\\MyApp.WebApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "frontend\\client\\wpf\\MyApp.Client.Wpf.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "shared\\MyApp.Client\\MyApp.Client.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "shared\\MyApp.Shared\\MyApp.Shared.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
